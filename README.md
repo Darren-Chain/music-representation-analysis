@@ -1,7 +1,6 @@
 # Exploring Audio Representations Across Popular Music Eras
 
-> A small-scale exploratory analysis using traditional audio features
-> and MERT.
+> A small-scale exploratory analysis using traditional audio features and MERT.
 
 ## Motivation
 
