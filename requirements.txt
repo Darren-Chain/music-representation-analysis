@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+umap-learn
+librosa
+soundfile
+mutagen
+tqdm
+torch
+transformers
